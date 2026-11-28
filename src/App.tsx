@@ -211,7 +211,10 @@ function App() {
 
       {/* Talks Section */}
       <div className="max-w-6xl mx-auto pt-8 pb-8 px-4 sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-bold text-gray-900 mb-8">Talks</h2>
+        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 mb-8">
+          <h2 className="text-3xl font-bold text-gray-900">Talks</h2>
+          <a href="https://slides.grimmer.io/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">All slides: slides.grimmer.io</a>
+        </div>
         <div className="grid gap-8 md:grid-cols-5 items-start">
         <figure className="md:col-span-2">
           <div className="bg-gray-900 rounded-lg shadow overflow-hidden">
@@ -224,6 +227,24 @@ function App() {
           <figcaption className="text-sm text-gray-500 mt-2">PyCon APAC 2021, Thailand</figcaption>
         </figure>
         <div className="md:col-span-3 bg-white rounded-lg shadow divide-y">
+          <div className="p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <h3 className="font-semibold text-gray-900">Fukuoka | Claude Meetup <span className="text-gray-500 font-normal">— Japan, Nov 29, 2026</span></h3>
+              <p className="text-gray-600 text-sm mt-1">Letting Claude clean up its memory without fear (memsaga)</p>
+            </div>
+            <div className="flex gap-3 text-sm">
+              <a href="https://slides.grimmer.io/s/memsaga-fukuoka" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800 whitespace-nowrap">slide <span className="text-gray-500">(日本語 / English)</span></a>
+            </div>
+          </div>
+          <div className="p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <h3 className="font-semibold text-gray-900">Claude Code Workshop <span className="text-gray-500 font-normal">— Taipei, Nov 26, 2026</span></h3>
+              <p className="text-gray-600 text-sm mt-1">Git history for CLAUDE.md, memory and skills (memsaga)</p>
+            </div>
+            <div className="flex gap-3 text-sm">
+              <a href="https://slides.grimmer.io/s/memsaga-taipei-2026-11" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">slide</a>
+            </div>
+          </div>
           <div className="p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
             <div>
               <h3 className="font-semibold text-gray-900">FOSSASIA Summit 2025 <span className="text-gray-500 font-normal">— Bangkok</span></h3>
