@@ -203,6 +203,9 @@ function App() {
                 Built a full-stack + algorithm team, designed the live collaborative share-screen architecture,
                 and resolved critical issues through close collaboration with astronomers.
               </p>
+              <a href="https://slides.grimmer.io/s/carta-nrao-2017" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800 mb-4">
+                The story in slides: the 2017 NRAO review, retold →
+              </a>
               <div className="flex flex-wrap gap-2">
                 <span className="px-3 py-1 bg-gray-100 text-gray-600 rounded-full text-sm">C++</span>
                 <span className="px-3 py-1 bg-gray-100 text-gray-600 rounded-full text-sm">JavaScript</span>
