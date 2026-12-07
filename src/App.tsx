@@ -251,7 +251,7 @@ function App() {
               <p className="text-gray-600 text-sm mt-1">CodeV: Streamlining Developer Workflow with an Open Source VS Code Launcher</p>
             </div>
             <div className="flex gap-3 text-sm">
-              <a href="https://slides.com/grimmer/fossasia-2025-switchv-streamlining-developer-workflow-with-an-open-source-vs-code-launcher" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">slide</a>
+              <a href="https://slides.grimmer.io/s/switchv-fossasia-2025" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">slide</a>
               <a href="https://www.youtube.com/watch?v=o5Y29yEV6BA" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">video</a>
             </div>
           </div>
@@ -261,7 +261,7 @@ function App() {
               <p className="text-gray-600 text-sm mt-1">Use Pyodide to run Python in browsers — rendering medical DICOM files</p>
             </div>
             <div className="flex gap-3 text-sm">
-              <a href="https://slides.com/grimmer/pyconapac_pyodide_dicom_viewer" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">slide</a>
+              <a href="https://slides.grimmer.io/s/pyodide-dicom-pyconapac-2021" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">slide</a>
               <a href="https://youtu.be/kd4C6KNbHT4" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">video</a>
             </div>
           </div>
@@ -271,7 +271,7 @@ function App() {
               <p className="text-gray-600 text-sm mt-1">Use Pyodide to run Python in browsers — rendering medical DICOM files</p>
             </div>
             <div className="flex gap-3 text-sm">
-              <a href="https://slides.com/grimmer/intro_pyodide_medical_dicom_viewer/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">slide</a>
+              <a href="https://slides.grimmer.io/s/pyodide-dicom-pycontw-2021" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">slide</a>
               <a href="https://www.youtube.com/watch?v=Wk6sePJb26o" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">video</a>
             </div>
           </div>
@@ -281,7 +281,7 @@ function App() {
               <p className="text-gray-600 text-sm mt-1">Synchronization & concurrency in JavaScript — introducing d4c-queue</p>
             </div>
             <div className="flex gap-3 text-sm">
-              <a href="https://slides.com/grimmer/intro_js_ts_task_queuelib_d4c/fullscreen" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">slide</a>
+              <a href="https://slides.grimmer.io/s/d4c-queue-coscup-2021" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">slide</a>
               <a href="https://www.youtube.com/watch?v=_wxSAEts35w" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">video</a>
             </div>
           </div>
