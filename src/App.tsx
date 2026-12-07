@@ -187,9 +187,13 @@ function App() {
             <div className="relative aspect-video bg-gray-900">
               <img
                 src="assets/carta-preview.png"
-                alt="CARTA visualization"
+                alt="The CARTA website, cartavis.org, in 2024"
                 className="absolute inset-0 w-full h-full object-contain"
               />
+              {/* The screenshot shows CARTA today, not the version I worked on (2016–2018). */}
+              <p className="absolute bottom-0 left-0 right-0 bg-black/60 px-3 py-1 text-xs text-gray-100">
+                CARTA today (cartavis.org, 2024), built by the international team after I left in 2018
+              </p>
             </div>
             <div className="p-6 flex flex-col flex-grow">
               <h3 className="text-xl font-bold text-gray-900 mb-3">Astronomy Software Development</h3>
